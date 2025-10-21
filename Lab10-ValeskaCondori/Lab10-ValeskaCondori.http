@@ -1,0 +1,6 @@
+@Lab10_ValeskaCondori_HostAddress = http://localhost:5196
+
+GET {{Lab10_ValeskaCondori_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
